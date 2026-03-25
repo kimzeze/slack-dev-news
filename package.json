@@ -1,0 +1,16 @@
+{
+  "name": "geeknews-slack-bot",
+  "version": "1.0.0",
+  "description": "GeekNews RSS를 AI로 분류하여 Slack에 전송하는 봇",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "local": "node src/local.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1",
+    "rss-parser": "^3.13.0"
+  }
+}
